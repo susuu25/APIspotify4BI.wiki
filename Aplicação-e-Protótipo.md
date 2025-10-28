@@ -17,10 +17,11 @@
 <p><img width="391" height="805" alt="image" src="https://github.com/user-attachments/assets/e96e13e2-0490-4051-925c-e36ae37ea053" />
 
 <br>
-<p>Clicando no ícone da foto de perfil, o usuário vai ser direcionado à página do perfil pessoal, onde ficará visível para quem visitar seu perfil, as playlists que optar como públicas.
+<p>Clicando no ícone da foto de perfil, o usuário vai ser direcionado à página do perfil pessoal, onde ficará visível para quem visitar seu perfil, as playlists que optar como públicas. <br>
+O botão "Saiba Mais" abre a página contendo os créditos da api
 <br>
 
-<p><img width="409" height="829" alt="image" src="https://github.com/user-attachments/assets/fb1be100-2b99-48a5-baed-68a38f3d5353" />
+<img width="397" height="827" alt="image" src="https://github.com/user-attachments/assets/b3c46f99-2378-412a-b8ab-ea9683c9c300" />
 
 
 <h3> Página 3: Perfil da banda<br> </h3>
@@ -49,7 +50,9 @@
 <br><img width="330" height="625" alt="image" src="https://github.com/user-attachments/assets/48ba71e8-9041-4ab3-aafd-0981b97d5cd4" />
 
 
-
+<h3> Página 6: créditos à api</h3>
+<img width="393" height="831" alt="image" src="https://github.com/user-attachments/assets/43f439f1-ba34-4c97-9485-7bee0390ec1a" />
+<p> Inclui o link para acesso à documentação da api, creditando o conteúdo do app a ela</p>
 
 <h2> Recursos que serão implementados: <br> </h2>
 
