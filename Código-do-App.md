@@ -93,6 +93,7 @@ Future<void> getApiData() async{
 
 Como o outro método, é assíncrono, com o método que realiza o pedido sendo ‘await’ pelos mesmos motivos. Aqui o link transformado varia dependendo do dado buscado na api, com o texto após ‘https://api.spotify.com/v1/’ identificando o conteúdo buscado. Nesse  exemplo, ‘browse/categories’ retorna as várias categorias que contém as músicas e artistas, como gêneros musicais ou lançamentos recentes e classificações do spotify.
 
+
 <br>
 Também verifica se o código retornado pela api indica que a operação funcionou, atribuindo o json retornado a uma variável. Também atualiza o estado da página para que as informações recebidas possam ser mostradas na página.
 
