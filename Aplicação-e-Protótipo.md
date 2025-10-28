@@ -12,7 +12,7 @@
 
 <p>Nessa página o usuário terá acesso não apenas a suas playlists, como também a lançamentos e indicações de bandas e músicas.
 <p>Caso clique na estrela, o usuário é encaminhado para a página de músicas favoritas (página 5)
-<p>A barra de pesquisas pode ser utilizada tanto para a consulta de bandas, quanto a consulta de músicas e perfis de outros usuários.
+<p>A barra de pesquisas pode ser utilizada tanto para a consulta de bandas e a consulta de músicas.
 
 <p><img width="391" height="805" alt="image" src="https://github.com/user-attachments/assets/e96e13e2-0490-4051-925c-e36ae37ea053" />
 
