@@ -69,7 +69,7 @@ Mapa com a autorização para o pedido da api. O tipo mapa é utilizado para fac
 Future<void> getApiData() async{
 
         final apiReturn = await http.get(
-          Uri.parse("https://api.spotify.com/v1/browse/categories),
+          Uri.parse("https://api.spotify.com/v1/browse/categories"),
           headers: apiCallHeader
         );
 
