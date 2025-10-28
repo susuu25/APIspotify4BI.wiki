@@ -23,7 +23,7 @@
 ## ListView
 
 * Widget que contém vários elementos em uma direção, permitindo com que o usuário arraste para mostrar mais elementos. 
-* Será usada para mostrar algumas músicas da banda em sua página, as playlists do usuário na página principal e do próprio usuário, as capas dos lançamentos 
+* Será usada para mostrar algumas músicas da banda em sua página, as playlists do usuário na página principal e na página do próprio usuário, as capas dos lançamentos, as músicas favoritas e as músicas da banda em sua página.
 
 
 # Página principal 
@@ -32,10 +32,10 @@
 * Na barra de pesquisa, o termo inserido é utilizado para buscar por uma música dentro da api.
 
 
-
-
 ## TextButton
 * Como o iconButton, com um texto ao invés de imagem. Na página do artista será utilizado no botão ‘mais’ para mostar outros álbuns
 * Na página com uma música, é usado em um botão que mostra o artista principal da música e o álbum dela.
+* Na página do usuário, o botão 'Saber Mais' abre a página de créditos da api
+* Na página da música, os botões de artista e álbum enviam para a página do artista que a criou
 
 
