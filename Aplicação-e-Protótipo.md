@@ -61,6 +61,6 @@ O botão "Saiba Mais" abre a página contendo os créditos da api
 
 
 
-<h2> Mudanças no protótipo: </h2>
+<h2> Mudanças no protótipo</h2>
 
 
