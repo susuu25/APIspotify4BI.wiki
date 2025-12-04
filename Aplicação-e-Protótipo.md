@@ -57,3 +57,10 @@ O botão "Saiba Mais" abre a página contendo os créditos da api
 <h2> Recursos que serão implementados: <br> </h2>
 
 <p> Todas as funcionalidades citadas a cima serão programadas e implementadas em nosso aplicativo.
+
+
+
+
+<h2> Mudanças no protótipo: </h2>
+
+
