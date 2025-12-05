@@ -62,5 +62,8 @@ O botão "Saiba Mais" abre a página contendo os créditos da api
 
 
 <h2> Mudanças no protótipo</h2>
+<br>
+<P> Duas páginas foram tiradas e algumas ideias modificadas. A página de favoritos e a página de perfil do usuário, foram retiradas, devido à ideia de transformarmos nosso aplicativo em um local mais geral, como um perfil de rede social do spotify em formato mobile. Por conta disso, algumas mudanças visuais foram feitas.
 
+<br><img width="941" height="528" alt="image" src="https://github.com/user-attachments/assets/8c707d39-ffe1-434b-9edb-df512efc9b83" />
 
